@@ -1,0 +1,105 @@
+Situación,ID,Sistema Origen,Título,Estado Jira,Estado Odoo,URL
+Solo en Jira,SIS-7147,Jira,"Configurar Switch PoE, para reemplazar el actual SWFAM37",Resuelta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7147
+Solo en Jira,SIS-7165,Jira,Bloqueo de MAC en Red Cableada.,Resuelta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7165
+Solo en Jira,SIS-7225,Jira,PRIORITARIO-Mensajes sospechosos en Teams,Abierta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7225
+Solo en Jira,SIS-7313,Jira,Tengo otro problema con Comunicaciones / telefonia Redes,Finalizada,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7313
+Solo en Jira,SIS-7341,Jira,Problema con consola UNIFI,Finalizada,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7341
+Solo en Jira,SIS-7343,Jira,Servidor para ESET-Wazuh,Abierta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7343
+Solo en Jira,SIS-7376,Jira,No estoy pudiendo enviar un mail,Abierta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7376
+Solo en Jira,SIS-7408,Jira,Problema de sincronización con vpn.,Abierta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7408
+Solo en Jira,SIS-7409,Jira,Sala Afourer sin conectividad de red cableada - informado 11-6-26,Abierta,,https://sanmiguelglobalti.atlassian.net/browse/SIS-7409
+Solo en Odoo,SIS-2022,Odoo,SMI-Crear un servidor en Azure con Windows Server 2022,,Cancelled,
+Solo en Odoo,SIS-2026,Odoo,SMI-Weekly 2026-02-09,,Solved,
+Solo en Odoo,SIS-2960,Odoo,SMI: Acceso de gestion switches 2960x de Munro,,Solved,
+Solo en Odoo,SIS-3660,Odoo,"Storeonce 3660 SanMiguel Famailla, actualización de OS a ultima versión",,Solved,
+Solo en Odoo,SIS-4430,Odoo,SMI: Desde al wifi sm-industria no se llega a https://vhmigprdci.mig.stl.hec.sap.biz:44300/sap/bc/ui2/flp#SIAPPA_APP-display,,Solved,
+Solo en Odoo,SIS-5277,Odoo,SMI-5277-Actualización Equipos AP Planta-Fincas,,Solved,
+Solo en Odoo,SIS-5528,Odoo,SMI-5528-Revision regla en Exchange de DLP,,Solved,
+Solo en Odoo,SIS-5537,Odoo,SMI-5537-Necesito pedir algo con Comunicaciones / telefonia Redes,,Solved,
+Solo en Odoo,SIS-5548,Odoo,SMI-5548 Necesitamos abrir los puertos del server en donde actualmente corre SPEC,,Solved,
+Solo en Odoo,SIS-5570,Odoo,SMI-5570-VPN CYGNUS,,Solved,
+Solo en Odoo,SIS-5597,Odoo,SMI-5597 Problemas de WiFi,,Solved,
+Solo en Odoo,SIS-5608,Odoo,SMI-5608-No puedo ingresar al AD con la VPN URUGUAY,,Solved,
+Solo en Odoo,SIS-5655,Odoo,SMI-5655 Verificacion de Acceso al smtp server de impresora Ricoh,,Solved,
+Solo en Odoo,SIS-5669,Odoo,SMI-5669 No puedo acceder a cygnus ,,Solved,
+Solo en Odoo,SIS-5709,Odoo,SMI-5709 Nuevo IP+Puerto Acceso WIFI SM_Industria,,Solved,
+Solo en Odoo,SIS-5712,Odoo,SMI-5712-SAP Tunnel Dropping,,Solved,
+Solo en Odoo,SIS-5722,Odoo,SMI-5722 Problemas conexion wifi SM-Corp luego de corte de energia electrica,,Solved,
+Solo en Odoo,SIS-5755,Odoo, SMI-5755-Aumento de almacenamiento en el DISCO C del SV de PBI,,Solved,
+Solo en Odoo,SIS-5787,Odoo,SMI-5787-Problema en la red para ingresar con un usuario nuevo en quintas ,,Solved,
+Solo en Odoo,SIS-5814,Odoo,SMI-5814-Acceso a  PLC por VPN,,Solved,
+Solo en Odoo,SIS-5820,Odoo,SMI-5820-Error backup SMAZRPA,,Solved,
+Solo en Odoo,SIS-5821,Odoo,SMI-5821-Actualizar S.O. del Servidor de Power BI,,Cancelled,
+Solo en Odoo,SIS-5830,Odoo,SMI-SIS-5830-Verificacion de backups - errores,,Solved,
+Solo en Odoo,SIS-5849,Odoo,SMI-SIS-5849-Verificacion de backups - errores,,Solved,
+Solo en Odoo,SIS-5857,Odoo,SMI-5857-Problema para ingresar a la corp,,Solved,
+Solo en Odoo,SIS-5863,Odoo,SMI-5863-Consulta dirección IP,,Solved,
+Solo en Odoo,SIS-5865,Odoo,SMI-5865-Verificacion de backups - errores,,Solved,
+Solo en Odoo,SIS-5885,Odoo,SMI-5885-Verificar permisos de puertos para app AVEVA,,Solved,
+Solo en Odoo,SIS-5886,Odoo,SMI-5886-Verificacion de backups,,Solved,
+Solo en Odoo,SIS-5893,Odoo,SIS-5893,,Solved,
+Solo en Odoo,SIS-5895,Odoo,SMI-5895-Crear un servidor en Azure con Windows Server 2022,,Solved,
+Solo en Odoo,SIS-5900,Odoo,SMI-5900-Ip del plc 00-00,,Solved,
+Solo en Odoo,SIS-5905,Odoo,SMI-5905-Tengo otro problema con Comunicaciones / telefonia Redes,,Solved,
+Solo en Odoo,SIS-5915,Odoo,SMI-5915-Conexión VPN,,Solved,
+Solo en Odoo,SIS-5920,Odoo,SMI-5920-Verificacion de backups,,Solved,
+Solo en Odoo,SIS-5930,Odoo,SMI-5930 Verificacion de backups,,Solved,
+Solo en Odoo,SIS-5936,Odoo,Verificacion de backups SIS-5936,,Solved,
+Solo en Odoo,SIS-6140,Odoo,NO puede conectar a VPN Forti - SIS-6140,,Solved,
+Solo en Odoo,SIS-6142,Odoo,Verificacion de backups SIS-6142,,Solved,
+Solo en Odoo,SIS-6161,Odoo,Verificacion de backups SIS-6161,,En revision,
+Solo en Odoo,SIS-6167,Odoo,SMI: SIS 6167 Acceso a BTP desde red SM-Industria,,Solved,
+Solo en Odoo,SIS-6181,Odoo,Verificacion de backups SIS-6181,,Solved,
+Solo en Odoo,SIS-6197,Odoo,Verificacion de backups SIS-6197,,En revision,
+Solo en Odoo,SIS-6207,Odoo,Verificacion de backups SIS-6207,,En revision,
+Solo en Odoo,SIS-6209,Odoo,SMI - SIS-6209 - Error de almacenamiento - Sharepoint/One Drive - Logística,,New,
+Solo en Odoo,SIS-6213,Odoo,SMI - SIS-6213 - Bloqueo de email,,New,
+Solo en Odoo,SIS-6239,Odoo,SMI: 6239 ,,Solved,
+Solo en Odoo,SIS-6255,Odoo,Verificacion de backups SIS-6255,,Solved,
+Solo en Odoo,SIS-6261,Odoo,Verificacion de backups SIS-6261,,Solved,
+Solo en Odoo,SIS-6296,Odoo,Verificacion de backups SIS-6296,,Solved,
+Solo en Odoo,SIS-6310,Odoo,Verificacion de backups SIS-6310,,En revision,
+Solo en Odoo,SIS-6346,Odoo,SMI - SIS-6346 - Tengo otro problema con Software Otro,,New,
+Solo en Odoo,SIS-6368,Odoo,Verificacion de backups SIS-6368,,En revision,
+Solo en Odoo,SIS-6387,Odoo,Verificacion de backups SIS-6387,,En revision,
+Solo en Odoo,SIS-6389,Odoo,SMI: SIS 6389 Permitir tráfico entre hosts 172.20.0.20 y 10.136.45.10,,Solved,
+Solo en Odoo,SIS-6397,Odoo,SMI - SIS-6397 - Acceso a la ruta \\Smazrpa\rpa\0_AutoSIB,,New,
+Solo en Odoo,SIS-6423,Odoo,Verificacion de backups SIS-6423,,En revision,
+Solo en Odoo,SIS-6444,Odoo,Verificacion de backups SIS-6444,,En revision,
+Solo en Odoo,SIS-6464,Odoo,Verificacion de backups SIS-6464,,En revision,
+Solo en Odoo,SIS-6509,Odoo,Verificacion de backups SIS-6509,,En revision,
+Solo en Odoo,SIS-6529,Odoo,Verificacion de backups SIS-6529,,En revision,
+Solo en Odoo,SIS-6566,Odoo,SMI: SIS  6566,,Solved,
+Solo en Odoo,SIS-6570,Odoo,SMI-SIS-6570-Habilitar Trafico,,Solved,
+Solo en Odoo,SIS-6594,Odoo,SMI - SIS - 6594 Correo DESEADO se despositan en carpeta 'Correo no Deseado' - SPAM [JIRA 41954],,New,
+Solo en Odoo,SIS-6614,Odoo,SYS-6614,,Solved,
+Solo en Odoo,SIS-6683,Odoo,SIS-6683 - Consulta,,Solved,
+Solo en Odoo,SIS-6685,Odoo,SYS-6685,,Solved,
+Solo en Odoo,SIS-6710,Odoo,Verificacion de backups SIS-6710,,En revision,
+Solo en Odoo,SIS-6711,Odoo,RE: [Jira] (SIS-6711) Solicitud para que los siguientes mails caigan en correo DESEADO - Bandeja de Entrada,,En revision,
+Solo en Odoo,SIS-6781,Odoo,SMI - SIS-6781 - Acceso al disco Famailla,,New,
+Solo en Odoo,SIS-6809,Odoo,SMI - SIS-6809 - Bloqueo de direccion de mail,,New,
+Solo en Odoo,SIS-6849,Odoo,Verificacion de backups SIS-6849,,En revision,
+Solo en Odoo,SIS-6865,Odoo,SMI - SIS - 6865 Verificar permisos grupo/perfil VPN-SOPORTE-SAP [JIRA 45178],,New,
+Solo en Odoo,SIS-6875,Odoo,SMI-Samiguest2 - SIS-6875,,Solved,
+Solo en Odoo,SIS-6939,Odoo,SMI - SIS-6939 - Correo DESEADO cae en buzon NO DESEADO,,New,
+Solo en Odoo,SIS-6968,Odoo,SMI - SIS - 6968 - Revisar servidor SMAZDC01 que tuvo un apagado inesperado o forzado ,,New,
+Solo en Odoo,SIS-7054,Odoo,SMI-SIS-7054 Problemas en la WiFi de Caspinchango / SSIDs Guest e Industrias,,Solved,
+Solo en Odoo,SIS-7058,Odoo,SMI: 7058 Configuración de Switch y AP para Depósito Caspinchango ,,En revision,
+En ambos,SIS-6726,Ambos,Equipo pierde relación de confianza con el dominio al intentar loguear - Arbuel401,Work in progress,New,https://sanmiguelglobalti.atlassian.net/browse/SIS-6726
+En ambos,SIS-7006,Ambos,Verificacion de backups - errores,Finalizada,New,https://sanmiguelglobalti.atlassian.net/browse/SIS-7006
+En ambos,SIS-7059,Ambos,"Configuración de AP y puerto en Switch, para cabina de Balanza Oeste.  ",Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7059
+En ambos,SIS-7104,Ambos,Mal funcionamineto de la SMCORP en zona comedor/Oficinas,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7104
+En ambos,SIS-7110,Ambos,"No tengo forma de bajar MS Teams, ni por web ni MS Store",Finalizada,En revision,https://sanmiguelglobalti.atlassian.net/browse/SIS-7110
+En ambos,SIS-7111,Ambos,Problema con SMCOPR en quinta 49 ,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7111
+En ambos,SIS-7114,Ambos,Verificacion de backups ,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7114
+En ambos,SIS-7148,Ambos,Elevar nivel de permisos en Cisco Controller al usuario: SOPORTE,Resuelta,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7148
+En ambos,SIS-7164,Ambos,Configurar Vlan de Cámaras en Puertos 11 y 12 de SWFAM37,Resuelta,New,https://sanmiguelglobalti.atlassian.net/browse/SIS-7164
+En ambos,SIS-7169,Ambos,"Configurar Switch PoE, para Casilla de Efleuntes",Resuelta,New,https://sanmiguelglobalti.atlassian.net/browse/SIS-7169
+En ambos,SIS-7170,Ambos,Puerto 21 del switch sin conectividad - Munro,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7170
+En ambos,SIS-7177,Ambos,Tengo otro problema con Comunicaciones / telefonia Redes,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7177
+En ambos,SIS-7190,Ambos,Tengo otro problema con Comunicaciones / telefonia Vpn,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7190
+En ambos,SIS-7217,Ambos,Tengo otro problema con Comunicaciones / telefonia Internet,Pending,En revision,https://sanmiguelglobalti.atlassian.net/browse/SIS-7217
+En ambos,SIS-7218,Ambos,Tengo otro problema con Comunicaciones / telefonia Internet,Finalizada,Solved,https://sanmiguelglobalti.atlassian.net/browse/SIS-7218
+En ambos,SIS-7327,Ambos,No es posible acceder a la aplicación Agro Tareo de Hispatec,Work in progress,Espera al cliente,https://sanmiguelglobalti.atlassian.net/browse/SIS-7327
+En ambos,SIS-7392,Ambos,Descargar inventario de VMs y recursos de Azure,Work in progress,Espera al cliente,https://sanmiguelglobalti.atlassian.net/browse/SIS-7392

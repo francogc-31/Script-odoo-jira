@@ -1,0 +1,31 @@
+ID_unico,Tipo,ID,Resumen,Informador,Estado,Fecha Creación,Última Actualización
+7111,Incident,SIS-7111,Problema con SMCOPR en quinta 49 ,Santiago sanchez,Finalizada,26/05/2026,05/06/2026
+7110,Incident,SIS-7110,"No tengo forma de bajar MS Teams, ni por web ni MS Store",Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,26/05/2026,02/06/2026
+7170,Incident,SIS-7170,Puerto 21 del switch sin conectividad - Munro,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,28/05/2026,02/06/2026
+7225,Incident,SIS-7225,PRIORITARIO-Mensajes sospechosos en Teams,Gabriel Rios,Abierta,02/06/2026,02/06/2026
+7169,Solicitud con Manager aprobador,SIS-7169,"Configurar Switch PoE, para Casilla de Efleuntes",Esteban Dario Ibañez,Resuelta,28/05/2026,02/06/2026
+7104,Incident,SIS-7104,Mal funcionamineto de la SMCORP en zona comedor/Oficinas,Santiago sanchez,Finalizada,26/05/2026,02/06/2026
+7218,Incident,SIS-7218,Tengo otro problema con Comunicaciones / telefonia Internet,Esteban Cioccio,Abierta,01/06/2026,01/06/2026
+7217,Incident,SIS-7217,Tengo otro problema con Comunicaciones / telefonia Internet,Esteban Cioccio,Abierta,01/06/2026,01/06/2026
+7190,Incident,SIS-7190,Tengo otro problema con Comunicaciones / telefonia Vpn,Esteban Cioccio,Finalizada,29/05/2026,01/06/2026
+7177,Incident,SIS-7177,Tengo otro problema con Comunicaciones / telefonia Redes,Esteban Cioccio,Finalizada,29/05/2026,01/06/2026
+7059,Incident,SIS-7059,"Configuración de AP y puerto en Switch, para cabina de Balanza Oeste.  ",Esteban Dario Ibañez,Finalizada,21/05/2026,01/06/2026
+7164,Solicitud con Manager aprobador,SIS-7164,Configurar Vlan de Cámaras en Puertos 11 y 12 de SWFAM37,Esteban Dario Ibañez,Resuelta,28/05/2026,01/06/2026
+7147,Solicitud con Manager aprobador,SIS-7147,"Configurar Switch PoE, para reemplazar el actual SWFAM37",Esteban Dario Ibañez,Resuelta,27/05/2026,01/06/2026
+6726,Incident,SIS-6726,Equipo pierde relación de confianza con el dominio al intentar loguear - Arbuel401,Fernando de Achaval,Work in progress,24/04/2026,29/05/2026
+7165,Solicitud con Manager aprobador,SIS-7165,Bloqueo de MAC en Red Cableada.,Esteban Dario Ibañez,Pending,28/05/2026,29/05/2026
+7006,General request,SIS-7006,Verificacion de backups - errores,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,18/05/2026,28/05/2026
+7114,Incident,SIS-7114,Verificacion de backups ,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,26/05/2026,28/05/2026
+7148,Solicitud con Manager aprobador,SIS-7148,Elevar nivel de permisos en Cisco Controller al usuario: SOPORTE,Esteban Dario Ibañez,Resuelta,27/05/2026,27/05/2026
+7058,Incident,SIS-7058,Configuración de Switch y AP para Depósito Caspinchango ,Esteban Dario Ibañez,Finalizada,21/05/2026,26/05/2026
+7100,Incident,SIS-7100,Problema para ingresar a la VPN ,Anibal Medina,Finalizada,25/05/2026,26/05/2026
+6209,Incident,SIS-6209,Error de almacenamiento - Sharepoint/One Drive - Logística,Blas Emanuel Renjifo Flores,Work in progress,17/03/2026,26/05/2026
+6346,Incident,SIS-6346,Tengo otro problema con Software Otro,Esteban Cioccio,Finalizada,29/03/2026,26/05/2026
+6781,Incident,SIS-6781,Acceso al disco Famailla,felizalde@sanmiguelglobal.com,Finalizada,29/04/2026,26/05/2026
+7054,Incident,SIS-7054,Problemas en la WiFi de Caspinchango,ALBERTO FELICIANO REINOZO,Finalizada,21/05/2026,22/05/2026
+6594,Incident,SIS-6594,Correo DESEADO se despositan en carpeta 'Correo no Deseado' - SPAM,e_dfitzpatrick@sanmiguelglobal.com,Finalizada,15/04/2026,22/05/2026
+6711,Incident,SIS-6711,Solicitud para que los siguientes mails caigan en correo DESEADO - Bandeja de Entrada,Pablo Ferrari,Finalizada,23/04/2026,22/05/2026
+7033,Incident,SIS-7033,PROBLEMA PARA CONECTAR A OUTLOOK,Santiago sanchez,Finalizada,20/05/2026,22/05/2026
+6213,Incident,SIS-6213,Bloqueo de email,vbudes@sanmiguelglobal.com,Finalizada,17/03/2026,21/05/2026
+6809,Incident,SIS-6809,Bloqueo de direccion de mail,mbilak@sanmiguelglobal.com,Finalizada,30/04/2026,21/05/2026
+6939,Incident,SIS-6939,Correo DESEADO cae en buzon NO DESEADO,Eliane Jmelnitsky,Finalizada,12/05/2026,21/05/2026

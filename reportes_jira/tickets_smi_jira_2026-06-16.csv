@@ -1,0 +1,27 @@
+ID_unico,Tipo,ID,Resumen,Informador,Estado,Fecha Creación,Última Actualización,URL
+7392,Incident,SIS-7392,Descargar inventario de VMs y recursos de Azure,Gabriel Rios,Work in progress,12/06/2026,16/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7392
+7409,Incident,SIS-7409,Sala Afourer sin conectividad de red cableada - informado 11-6-26,Técnico Buenos Aires - Héctor Raul Rodriguez,Abierta,16/06/2026,16/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7409
+7408,Incident,SIS-7408,Problema de sincronización con vpn.,Santiago sanchez,Abierta,16/06/2026,16/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7408
+7376,Incident,SIS-7376,No estoy pudiendo enviar un mail,szavaleta@sanmiguelglobal.com,Abierta,11/06/2026,16/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7376
+6726,Incident,SIS-6726,Equipo pierde relación de confianza con el dominio al intentar loguear - Arbuel401,Fernando de Achaval,Work in progress,24/04/2026,12/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-6726
+7327,Incident,SIS-7327,No es posible acceder a la aplicación Agro Tareo de Hispatec,Gabriel Rios,Work in progress,09/06/2026,11/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7327
+7341,Incident,SIS-7341,Problema con consola UNIFI,Santiago sanchez,Finalizada,09/06/2026,10/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7341
+7343,General request,SIS-7343,Servidor para ESET-Wazuh,Gabriel Rios,Abierta,10/06/2026,10/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7343
+7313,Incident,SIS-7313,Tengo otro problema con Comunicaciones / telefonia Redes,Esteban Dario Ibañez,Finalizada,08/06/2026,08/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7313
+7218,Incident,SIS-7218,Tengo otro problema con Comunicaciones / telefonia Internet,Esteban Cioccio,Finalizada,01/06/2026,08/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7218
+7165,Solicitud con Manager aprobador,SIS-7165,Bloqueo de MAC en Red Cableada.,Esteban Dario Ibañez,Resuelta,28/05/2026,08/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7165
+7217,Incident,SIS-7217,Tengo otro problema con Comunicaciones / telefonia Internet,Esteban Cioccio,Pending,01/06/2026,08/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7217
+7111,Incident,SIS-7111,Problema con SMCOPR en quinta 49 ,Santiago sanchez,Finalizada,26/05/2026,05/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7111
+7110,Incident,SIS-7110,"No tengo forma de bajar MS Teams, ni por web ni MS Store",Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,26/05/2026,02/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7110
+7170,Incident,SIS-7170,Puerto 21 del switch sin conectividad - Munro,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,28/05/2026,02/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7170
+7225,Incident,SIS-7225,PRIORITARIO-Mensajes sospechosos en Teams,Gabriel Rios,Abierta,02/06/2026,02/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7225
+7169,Solicitud con Manager aprobador,SIS-7169,"Configurar Switch PoE, para Casilla de Efleuntes",Esteban Dario Ibañez,Resuelta,28/05/2026,02/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7169
+7104,Incident,SIS-7104,Mal funcionamineto de la SMCORP en zona comedor/Oficinas,Santiago sanchez,Finalizada,26/05/2026,02/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7104
+7190,Incident,SIS-7190,Tengo otro problema con Comunicaciones / telefonia Vpn,Esteban Cioccio,Finalizada,29/05/2026,01/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7190
+7177,Incident,SIS-7177,Tengo otro problema con Comunicaciones / telefonia Redes,Esteban Cioccio,Finalizada,29/05/2026,01/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7177
+7059,Incident,SIS-7059,"Configuración de AP y puerto en Switch, para cabina de Balanza Oeste.  ",Esteban Dario Ibañez,Finalizada,21/05/2026,01/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7059
+7164,Solicitud con Manager aprobador,SIS-7164,Configurar Vlan de Cámaras en Puertos 11 y 12 de SWFAM37,Esteban Dario Ibañez,Resuelta,28/05/2026,01/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7164
+7147,Solicitud con Manager aprobador,SIS-7147,"Configurar Switch PoE, para reemplazar el actual SWFAM37",Esteban Dario Ibañez,Resuelta,27/05/2026,01/06/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7147
+7006,General request,SIS-7006,Verificacion de backups - errores,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,18/05/2026,28/05/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7006
+7114,Incident,SIS-7114,Verificacion de backups ,Técnico Buenos Aires - Héctor Raul Rodriguez,Finalizada,26/05/2026,28/05/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7114
+7148,Solicitud con Manager aprobador,SIS-7148,Elevar nivel de permisos en Cisco Controller al usuario: SOPORTE,Esteban Dario Ibañez,Resuelta,27/05/2026,27/05/2026,https://sanmiguelglobalti.atlassian.net/browse/SIS-7148

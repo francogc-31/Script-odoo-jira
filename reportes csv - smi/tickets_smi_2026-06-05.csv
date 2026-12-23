@@ -1,0 +1,47 @@
+Number ID,Título,Técnico,Estado,Cliente,Fecha de cración,Fecha de última modificación
+,SMI - Brainstorming,Bruno Bonanno,New,S.A San Miguel A G I C I Y F,02-06-2026,04-06-2026
+7169,"SMI: SIS-7169 Configurar Switch PoE, para Casilla de Efleuntes",Claudio Maina,New,"S.A San Miguel A G I C I Y F, Esteban Cioccio",04-06-2026,04-06-2026
+,"No tengo forma de bajar MS Teams, ni por web ni MS Store",Leonardo Carretero,En revision,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,04-06-2026
+,Falla de conexión: Streamline Printserver <> Fincas (Discovery),Claudio Maina,In Progress,S.A San Miguel A G I C I Y F,18-05-2026,04-06-2026
+,SMI - Configuracion Syslog-Wazuh en FortiGates,Miranda Navarro,Espera al cliente,S.A San Miguel A G I C I Y F,01-06-2026,03-06-2026
+7058,SMI: 7058 Configuración de Switch y AP para Depósito Caspinchango ,Claudio Maina,En revision,"S.A San Miguel A G I C I Y F, Horacio Orlando Elias Martinez",26-05-2026,03-06-2026
+7110,"smi: 7110 No tengo forma de bajar MS Teams, ni por web ni MS Store",Claudio Maina,En revision,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",27-05-2026,03-06-2026
+7170,Puerto 21 del switch sin conectividad - Munro SIS-7170,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",28-05-2026,02-06-2026
+,SMI-Preparacion Ventana Munro,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",06-04-2026,02-06-2026
+2026,SMI-Guardia Pasiva 2026-02,Nahuel Gimeno,Solved,S.A San Miguel A G I C I Y F,03-02-2026,01-06-2026
+2026,SMI-Guardia Pasiva 2026-01,Nahuel Gimeno,Solved,S.A San Miguel A G I C I Y F,03-02-2026,01-06-2026
+7110,Recuperar: Verificacion de backups SIS-7110,Leonardo Carretero,New,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,01-06-2026
+7190,SMI-SIS-7190 Tengo otro problema con Comunicaciones / telefonia Vpn,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,01-06-2026,01-06-2026
+,SMI - Revisión de tickets,Franco Garcia Carril,In Progress,S.A San Miguel A G I C I Y F,15-05-2026,01-06-2026
+7177,SAN-Acceso a server SMUYFS01 desde Famailla y SM-Corp WiFi - SYS-7177,Miranda Navarro,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",29-05-2026,01-06-2026
+,"Configurar Switch PoE, para reemplazar el actual SWFAM37",Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",28-05-2026,01-06-2026
+6209,SMI - SIS-6209 - Error de almacenamiento - Sharepoint/One Drive - Logística,Leonardo Carretero,En revision,S.A San Miguel A G I C I Y F,19-05-2026,30-05-2026
+6726,SMI - SIS-6726 - Equipo pierde relación de confianza con el dominio al intentar loguear - Arbuel401,Leonardo Carretero,Espera al cliente,S.A San Miguel A G I C I Y F,19-05-2026,29-05-2026
+6968,SMI - SIS - 6968 - Revisar servidor SMAZDC01 que tuvo un apagado inesperado o forzado ,Leonardo Carretero,In Progress,"S.A San Miguel A G I C I Y F, Gabriel Rios",18-05-2026,29-05-2026
+7114,Verificacion de backups SIS-7114,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,29-05-2026
+7006,Verificacion de backups SIS-7006,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",18-05-2026,28-05-2026
+7110,Verificacion de backups SIS-7110,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,28-05-2026
+7148,SMI: 7148-Elevar nivel de permisos en Cisco Controller al usuario: SOPORTE,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",28-05-2026,28-05-2026
+,SMI: Problema para conectar a la vpn. ,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Santiago Sanchez",26-05-2026,28-05-2026
+7059,"SMI-SIS-7059 Configuración de AP y puerto en Switch, para cabina de Balanza Oeste.",Claudio Maina,Solved,S.A San Miguel A G I C I Y F,26-05-2026,26-05-2026
+6875,SMI-SIS-6875- Tengo otro problema con Comunicaciones / telefonia Internet,Miranda Navarro,Cancelled,S.A San Miguel A G I C I Y F,26-05-2026,26-05-2026
+7054,SMI-SIS-7054 Problemas en la WiFi de Caspinchango / SSIDs Guest e Industrias,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,26-05-2026,26-05-2026
+,SMI UY PAY - Modificaciones wireless,Miranda Navarro,Solved,S.A San Miguel A G I C I Y F,11-05-2026,26-05-2026
+,SMI-UY-PAY Rediseño Wireless,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,17-04-2026,26-05-2026
+7104,SMI-SIS-7104-Mal funcionamineto de la SMCORP en zona comedor/Oficinas,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,26-05-2026,26-05-2026
+6346,SMI - SIS-6346 - Tengo otro problema con Software Otro,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",19-05-2026,26-05-2026
+6781,SMI - SIS-6781 - Acceso al disco Famailla,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,19-05-2026,26-05-2026
+6397,SMI - SIS-6397 - Acceso a la ruta \\Smazrpa\rpa\0_AutoSIB,Leonardo Carretero,Solved,S.A San Miguel A G I C I Y F,19-05-2026,22-05-2026
+6213,SMI - SIS-6213 - Bloqueo de email,Leonardo Carretero,Solved,S.A San Miguel A G I C I Y F,19-05-2026,22-05-2026
+7058,SMI - SIS-7058 - Configuración de Switch y AP para Depósito Caspinchango,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,22-05-2026,22-05-2026
+4430,SMI: Desde al wifi sm-industria no se llega a https://vhmigprdci.mig.stl.hec.sap.biz:44300/sap/bc/ui2/flp#SIAPPA_APP-display,Claudio Maina,Solved,S.A San Miguel A G I C I Y F,20-05-2026,22-05-2026
+6865,SMI - SIS - 6865 Verificar permisos grupo/perfil VPN-SOPORTE-SAP [JIRA 45178],Leonardo Carretero,Cancelled,"S.A San Miguel A G I C I Y F, Gabriel Rios",15-05-2026,22-05-2026
+6809,SMI - SIS-6809 - Bloqueo de direccion de mail,Leonardo Carretero,Solved,S.A San Miguel A G I C I Y F,19-05-2026,21-05-2026
+6939,SMI - SIS-6939 - Correo DESEADO cae en buzon NO DESEADO,Leonardo Carretero,Solved,S.A San Miguel A G I C I Y F,19-05-2026,21-05-2026
+6594,SMI - SIS - 6594 Correo DESEADO se despositan en carpeta 'Correo no Deseado' - SPAM [JIRA 41954],Leonardo Carretero,Solved,S.A San Miguel A G I C I Y F,15-05-2026,21-05-2026
+,SMI: Problema de Lentitud en caspichango,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",18-05-2026,19-05-2026
+,SMI-AR-MUN Recambio de Firewall,Claudio Maina,Solved,S.A San Miguel A G I C I Y F,17-04-2026,19-05-2026
+6685,SYS-6685,Miranda Navarro,Solved,S.A San Miguel A G I C I Y F,11-05-2026,18-05-2026
+,SMI - Revisión de políticas FSSO y navegación a Internet,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,18-05-2026,18-05-2026
+,SMI - Auditoria grupos de AD MFA y sin MFA para autenticacion via FortiClient,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,18-05-2026,18-05-2026
+,Problemas con WIFI CORP San Miguel,Oswald Fajardo,Solved,S.A San Miguel A G I C I Y F,18-05-2026,18-05-2026

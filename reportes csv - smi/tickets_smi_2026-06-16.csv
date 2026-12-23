@@ -1,0 +1,37 @@
+Number ID,Título,Técnico,Estado,Cliente,Fecha de cración,Fecha de última modificación
+7392,SMI-SIS-7392-Informacion-VMs-Azure,Sin asignar,Espera al cliente,S.A San Miguel A G I C I Y F,16-06-2026,16-06-2026
+6726,SMI-SIS-6726-Equipo pierde relación de confianza con el dominio al intentar loguear - Arbuel401,Leonardo Carretero,Espera al cliente,S.A San Miguel A G I C I Y F,19-05-2026,16-06-2026
+7217,SMI - SIS-7217 - Quintas habilitar wifi Industrias para dispositivos Zebra,Bruno Bonanno,En revision,S.A San Miguel A G I C I Y F,08-06-2026,16-06-2026
+,Falla de conexión: Streamline Printserver <> Fincas (Discovery),Claudio Maina,En revision,S.A San Miguel A G I C I Y F,18-05-2026,16-06-2026
+,SMI - Brainstorming,Bruno Bonanno,En revision,S.A San Miguel A G I C I Y F,02-06-2026,13-06-2026
+,SMI - Error de Licencia VMware: VM no pueden encender,Gonzalo Crespo,Solved,S.A San Miguel A G I C I Y F,11-06-2026,11-06-2026
+,SMI - Post-Startup SMFAMESETMID00: Configuración y Onboarding,Sin asignar,New,S.A San Miguel A G I C I Y F,11-06-2026,11-06-2026
+7164,smi: SIS-7164 puertos11 y 12 en vlan cámaras ,Claudio Maina,New,"S.A San Miguel A G I C I Y F, Horacio De Chazal",09-06-2026,11-06-2026
+,SMI - Configuracion Syslog-Wazuh en FortiGates,Miranda Navarro,Espera al cliente,S.A San Miguel A G I C I Y F,01-06-2026,10-06-2026
+7327,SMI-SIS-7327-Hispatec Caido,Gonzalo Crespo,Espera al cliente,"S.A San Miguel A G I C I Y F, Gabriel Rios",09-06-2026,10-06-2026
+,SMI: vpn salinas falla en el vinculo de NOANET,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",08-06-2026,10-06-2026
+,SMI: configuracion puerto para camaras en switch FAM01-2,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",04-06-2026,10-06-2026
+7111,SMI: SIS-7111 Problema con SMCOPR en quinta 49,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",08-06-2026,10-06-2026
+,SMI-Storage Account smbkpveeam,Leonardo Carretero,New,S.A San Miguel A G I C I Y F,08-06-2026,09-06-2026
+,"SIS: Configurar un SW PoE, para la casilla de Efluentes, el cual estará conectado en cascada al SW de la oficina de Efluentes.",Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",09-06-2026,09-06-2026
+7110,Recuperar: Verificacion de backups SIS-7110,Leonardo Carretero,En revision,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,09-06-2026
+,SMI - Revisión de tickets,Franco Garcia Carril,En revision,S.A San Miguel A G I C I Y F,15-05-2026,09-06-2026
+7169,"SMI: SIS-7169 Configurar Switch PoE, para Casilla de Efleuntes",Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",04-06-2026,08-06-2026
+7218,SMI - SIS-7218 - UY wifi Starlink prendida por default,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,08-06-2026,08-06-2026
+6968,SMI - SIS - 6968 - Revisar servidor SMAZDC01 que tuvo un apagado inesperado o forzado ,Leonardo Carretero,En revision,"S.A San Miguel A G I C I Y F, Gabriel Rios",18-05-2026,06-06-2026
+,"No tengo forma de bajar MS Teams, ni por web ni MS Store",Leonardo Carretero,En revision,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,04-06-2026
+7058,SMI: 7058 Configuración de Switch y AP para Depósito Caspinchango ,Claudio Maina,En revision,"S.A San Miguel A G I C I Y F, Horacio Orlando Elias Martinez",26-05-2026,03-06-2026
+7110,"smi: 7110 No tengo forma de bajar MS Teams, ni por web ni MS Store",Claudio Maina,En revision,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",27-05-2026,03-06-2026
+7170,Puerto 21 del switch sin conectividad - Munro SIS-7170,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",28-05-2026,02-06-2026
+,SMI-Preparacion Ventana Munro,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",06-04-2026,02-06-2026
+2026,SMI-Guardia Pasiva 2026-02,Nahuel Gimeno,Solved,S.A San Miguel A G I C I Y F,03-02-2026,01-06-2026
+2026,SMI-Guardia Pasiva 2026-01,Nahuel Gimeno,Solved,S.A San Miguel A G I C I Y F,03-02-2026,01-06-2026
+7190,SMI-SIS-7190 Tengo otro problema con Comunicaciones / telefonia Vpn,Bruno Bonanno,Solved,S.A San Miguel A G I C I Y F,01-06-2026,01-06-2026
+7177,SAN-Acceso a server SMUYFS01 desde Famailla y SM-Corp WiFi - SYS-7177,Miranda Navarro,Solved,"S.A San Miguel A G I C I Y F, Esteban Cioccio",29-05-2026,01-06-2026
+,"Configurar Switch PoE, para reemplazar el actual SWFAM37",Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",28-05-2026,01-06-2026
+6209,SMI - SIS-6209 - Error de almacenamiento - Sharepoint/One Drive - Logística,Leonardo Carretero,En revision,S.A San Miguel A G I C I Y F,19-05-2026,30-05-2026
+7114,Verificacion de backups SIS-7114,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,29-05-2026
+7006,Verificacion de backups SIS-7006,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",18-05-2026,28-05-2026
+7110,Verificacion de backups SIS-7110,Leonardo Carretero,Solved,"S.A San Miguel A G I C I Y F, Héctor Raul Rodriguez",26-05-2026,28-05-2026
+7148,SMI: 7148-Elevar nivel de permisos en Cisco Controller al usuario: SOPORTE,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Horacio De Chazal",28-05-2026,28-05-2026
+,SMI: Problema para conectar a la vpn. ,Claudio Maina,Solved,"S.A San Miguel A G I C I Y F, Santiago Sanchez",26-05-2026,28-05-2026
